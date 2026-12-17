@@ -1,0 +1,12 @@
+a {
+  text-decoration: none;
+}
+
+.active {
+  color: black;
+  border-bottom: 2px solid black;
+}
+
+.inactive {
+  color: grey;
+}
